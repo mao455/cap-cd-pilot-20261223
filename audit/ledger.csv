@@ -1,0 +1,12 @@
+层,事实,相对private来源,时刻,在线,强度及偏差,后验许可,泄漏风险
+P1,设备标称标定，不给真实外参,"protocol/configs/protocol.yaml 39–76,147–153, old/vision.py 3–7, stereo_surface.py 4–7, calibration.json",静态,可见,标称强，实际未知,允许,无额外算法
+P1,直径近似值,"old/mesh_nominal_grasps.json plans[1].radius_m, old/prior.json physical_radius_prior_m, p4/golf_grasp_comparison.md",静态先验,可见,历史先验，非独立测量,仅粗尺度,可能提供尺寸先验
+P2,关节跟踪偏差,../audit/samples.json band 第一个样本及 tools/data.py,首次进入高度带,前令和实测可见，分层事后,数值强，受旧策略驱动,开发聚合,可能提示接触，不能推出门槛
+Q1,完整空间终局,"p4results/full.csv ball1_terminal,ball2_terminal,layout",终局,不可见,全批54已知6缺失，旧策略驱动,仅分组,同布局重复
+Q2,升高未交付与反例,"archive/G31{5,6},G32{1,4}/record.hdf5 objects/...pose_world; outcome.json",高度带及终局,不可见,同版本不同配置，非独立,仅开发聚合,报告存在性，删精确时刻与动作
+Q3,台架主格,p4results/main01/cases.csv group ABCD alt 0，p4/judge.py,台架结束,不可见,其他策略驱动，选择性环境,仅开发聚合,删配方与保护语义
+P_sample,五路接管画面,archive/G315/record.hdf5 cameras/*/rgb[297]，audit/decisions.jsonl 第298行,发令前,同类可见，JPEG像素不同,单布局边界,仅离线样例,可能见首球撤手姿势
+S,旧程序及绑定,"source.json, archive/G315/loaded_policy.json, ../audit/binding.json",运行前,仅C代码,哈希交叉,C仅依赖,隐含参数和选择
+S,检测缺失及交接逻辑,cap/withdraw.csv，old/next_ball.py 132–142,撤手,程序内部,软件日志强，实际可见性未知,只留私有,删除精确窗和检测计数
+S,配置遗漏,archive_extra/G327*，archive/G327至333,登记至运行,不可用作物理效应,加载强，未执行预期条件,私有,排除七条机制归因
+S,原始历史及台架配方,"p4/REPORT.md, p4/golf_grasp_comparison.md, cap/EVIDENCE.md",事后,不可见,含解释性文字,私有,禁止移植动作序列及门槛

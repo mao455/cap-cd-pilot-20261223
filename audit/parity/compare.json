@@ -1,0 +1,25 @@
+{
+  "conditioned": false,
+  "diff": [],
+  "first_historical_divergence": [
+    6,
+    5.137920379638672e-05
+  ],
+  "last": {
+    "done": false,
+    "dt": 208.607,
+    "error": "bounded_phase_progress_exhausted",
+    "guard": "measured_arm_reference",
+    "hist": 0.004041790962219238,
+    "intent": false,
+    "mode": "second_reobserve",
+    "owner": "independent_terminal",
+    "started": 296,
+    "t": 441
+  },
+  "lengths": [
+    442,
+    442
+  ],
+  "max_abs_rad": 0.0
+}

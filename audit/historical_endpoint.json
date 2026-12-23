@@ -1,0 +1,76 @@
+{
+  "G315": {
+    "complete_new_endpoint": null,
+    "hold_proxy": true,
+    "independent_clearance": 678,
+    "joint60": "pass",
+    "legacy_handoff": 695,
+    "max_finger_measured_motion_next_10": 0.6405448019504547,
+    "order": [
+      264,
+      687
+    ],
+    "release_authorized_and_changed": [
+      667
+    ],
+    "terminal": [
+      true,
+      true
+    ]
+  },
+  "G316": {
+    "complete_new_endpoint": null,
+    "hold_proxy": true,
+    "independent_clearance": null,
+    "joint60": "pass",
+    "legacy_handoff": null,
+    "max_finger_measured_motion_next_10": null,
+    "order": [
+      268,
+      null
+    ],
+    "release_authorized_and_changed": [],
+    "terminal": [
+      true,
+      false
+    ]
+  },
+  "G321": {
+    "complete_new_endpoint": null,
+    "hold_proxy": true,
+    "independent_clearance": 688,
+    "joint60": "pass",
+    "legacy_handoff": null,
+    "max_finger_measured_motion_next_10": 0.6130985170602798,
+    "order": [
+      272,
+      697
+    ],
+    "release_authorized_and_changed": [
+      671
+    ],
+    "terminal": [
+      true,
+      true
+    ]
+  },
+  "G324": {
+    "complete_new_endpoint": null,
+    "hold_proxy": true,
+    "independent_clearance": 695,
+    "joint60": "pass",
+    "legacy_handoff": null,
+    "max_finger_measured_motion_next_10": 0.6494394242763519,
+    "order": [
+      269,
+      704
+    ],
+    "release_authorized_and_changed": [
+      680
+    ],
+    "terminal": [
+      true,
+      true
+    ]
+  }
+}

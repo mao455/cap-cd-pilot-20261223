@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+private/
+*.hdf5
+*.h5
+*.npz
+*.bin
+*.jsonl
+*.log
+*.png
+*.jpg
+*.mp4
+stage/sample/
+stage/robot/

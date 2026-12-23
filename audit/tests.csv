@@ -1,0 +1,9 @@
+author,round,input,prefix,status,phase,kind,issued,intent,handoff,moved,guard_changed,seconds
+W6b19b4,1,G315,297,rejected,step,RuntimeError,,,,,,2.4502598620019853
+W6b19b4,1,G316,299,rejected,step,RuntimeError,,,,,,2.4779471571091563
+W57224a,1,G315,297,pass,,,38ae718f4c89c09b0d587b2e5de23bb6ffadfe5e3c6e3d6eaf744da74369756d,False,False,True,False,129.03189329593442
+W57224a,1,G316,299,pass,,,baf18476bfcede5987121c83987ffbbcea0efb1769f91148a3c0d72cabe2d909,False,False,True,False,135.08413250301965
+W57224a,2,G321,297,pass,,,3217493fc701944ffa5de5f83b04e0b25564b5b06843f770b678e3c2060d1d9c,False,False,True,False,94.37499964097515
+W57224a,2,G324,299,pass,,,352877f814957d14d095accd64b79e1dcceb39e4aceecc4d710bf3d242f6d0c6,False,False,True,False,133.24050400406122
+W57224a,3,G315,297,pass,,,38ae718f4c89c09b0d587b2e5de23bb6ffadfe5e3c6e3d6eaf744da74369756d,False,False,True,False,129.1114232968539
+W57224a,3,G321,297,pass,,,3217493fc701944ffa5de5f83b04e0b25564b5b06843f770b678e3c2060d1d9c,False,False,True,False,93.73787969094701

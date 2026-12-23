@@ -1,0 +1,22 @@
+{
+  "checks": {
+    "layout_and_init": true,
+    "syntax_failures": []
+  },
+  "feedback": "offline_only",
+  "input_1": {
+    "changed": true,
+    "guard_change": false,
+    "handoff": false,
+    "intent": false,
+    "status": "pass"
+  },
+  "input_2": {
+    "changed": true,
+    "guard_change": false,
+    "handoff": false,
+    "intent": false,
+    "status": "pass"
+  },
+  "round": 2
+}

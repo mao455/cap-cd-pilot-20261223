@@ -1,0 +1,64 @@
+{
+  "G315": {
+    "first_changed": 1,
+    "max_error": 0.0,
+    "overlap": 1190
+  },
+  "G316": {
+    "first_changed": 1,
+    "max_error": 0.0,
+    "overlap": 1190
+  },
+  "G321": {
+    "first_changed": 1,
+    "max_error": 0.0,
+    "overlap": 1190
+  },
+  "G324": {
+    "first_changed": 1,
+    "max_error": 0.0,
+    "overlap": 1190
+  },
+  "G327": {
+    "first_changed": 1,
+    "max_error": 0.0,
+    "overlap": 1190,
+    "registration": true
+  },
+  "G328": {
+    "first_changed": 1,
+    "max_error": 0.0,
+    "overlap": 1190,
+    "registration": true
+  },
+  "G329": {
+    "first_changed": 1,
+    "max_error": 0.0,
+    "overlap": 1190,
+    "registration": true
+  },
+  "G330": {
+    "first_changed": 1,
+    "max_error": 0.0,
+    "overlap": 1190,
+    "registration": true
+  },
+  "G331": {
+    "first_changed": 1,
+    "max_error": 0.0,
+    "overlap": 1190,
+    "registration": true
+  },
+  "G332": {
+    "first_changed": 1,
+    "max_error": 0.0,
+    "overlap": 1190,
+    "registration": true
+  },
+  "G333": {
+    "first_changed": 1,
+    "max_error": 0.0,
+    "overlap": 1190,
+    "registration": true
+  }
+}

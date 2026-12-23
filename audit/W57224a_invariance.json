@@ -1,0 +1,31 @@
+{
+  "compared": [
+    "intent",
+    "handoff",
+    "proposed",
+    "issued"
+  ],
+  "fields_dropped": [
+    "unused_label",
+    "filename",
+    "future_bytes"
+  ],
+  "original": "pass",
+  "rc": 0,
+  "repeat": {
+    "changed": true,
+    "guard_change": false,
+    "handoff": false,
+    "init_s": 1.026663841912523,
+    "intent": false,
+    "issued": "38ae718f4c89c09b0d587b2e5de23bb6ffadfe5e3c6e3d6eaf744da74369756d",
+    "prefix": 297,
+    "prefix_peak": 1.0134423379786313,
+    "proposed": "38ae718f4c89c09b0d587b2e5de23bb6ffadfe5e3c6e3d6eaf744da74369756d",
+    "status": "pass",
+    "step_s": 0.5507770699914545
+  },
+  "same": true,
+  "second": "pass",
+  "visible_sha256": "a7d5ab1250920d154211ea7ec998f976973dc6581b4047f057729b5c5d0dbaf4"
+}

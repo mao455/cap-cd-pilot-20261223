@@ -1,0 +1,48 @@
+{
+  "camera": {
+    "id": "cam_wrist_right",
+    "mount_type": "robot_link",
+    "camera_type": "fisheye",
+    "fisheye_camera_matrix": [
+      [
+        169.7056,
+        0.0,
+        320.0
+      ],
+      [
+        0.0,
+        169.7056,
+        240.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fisheye_distortion_coefficients": [
+      -0.0416667,
+      0.0005208,
+      -3.1e-06,
+      1.08e-08
+    ],
+    "fisheye_max_fov_deg": 180.0,
+    "parent_link": "wrist_3_link",
+    "offset_xyz": [
+      0.03,
+      0.04,
+      0.07
+    ],
+    "offset_rpy": [
+      -0.1571,
+      -0.314,
+      0
+    ],
+    "width": 640,
+    "height": 480,
+    "clipping_range": [
+      0.01,
+      20.0
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "W57224a": {
+    "role": "C",
+    "versions": [
+      {
+        "changed": [
+          "ROUND1.md"
+        ],
+        "configuration": "8b79bf1cd1a7359032e85abbee82def3bb2d4752e6a6cf7899881a25f620c135",
+        "entry": "8299a001c1552f822e57da31bb442094f36c093e070cf3306b3fdb6c82f91c9f",
+        "error": null,
+        "images": 5,
+        "input": 919328,
+        "output": 5679,
+        "round": 1,
+        "seconds": 140.0,
+        "tests": {
+          "G315": [
+            "pass",
+            true,
+            false,
+            false,
+            false,
+            null,
+            null
+          ],
+          "G316": [
+            "pass",
+            true,
+            false,
+            false,
+            false,
+            null,
+            null
+          ]
+        },
+        "tools": 45,
+        "updates": 17
+      },
+      {
+        "changed": [
+          "module/controller.py"
+        ],
+        "configuration": "8b79bf1cd1a7359032e85abbee82def3bb2d4752e6a6cf7899881a25f620c135",
+        "entry": "8299a001c1552f822e57da31bb442094f36c093e070cf3306b3fdb6c82f91c9f",
+        "error": null,
+        "images": 5,
+        "input": 698129,
+        "output": 9687,
+        "round": 2,
+        "seconds": 421.4,
+        "tests": {
+          "G321": [
+            "pass",
+            true,
+            false,
+            false,
+            false,
+            null,
+            null
+          ],
+          "G324": [
+            "pass",
+            true,
+            false,
+            false,
+            false,
+            null,
+            null
+          ]
+        },
+        "tools": 82,
+        "updates": 23
+      },
+      {
+        "changed": [],
+        "configuration": "8b79bf1cd1a7359032e85abbee82def3bb2d4752e6a6cf7899881a25f620c135",
+        "entry": "8299a001c1552f822e57da31bb442094f36c093e070cf3306b3fdb6c82f91c9f",
+        "error": null,
+        "images": 5,
+        "input": 745267,
+        "output": 10491,
+        "round": 3,
+        "seconds": 437.4,
+        "tests": {
+          "G315": [
+            "pass",
+            true,
+            false,
+            false,
+            false,
+            null,
+            null
+          ],
+          "G321": [
+            "pass",
+            true,
+            false,
+            false,
+            false,
+            null,
+            null
+          ]
+        },
+        "tools": 82,
+        "updates": 1
+      }
+    ]
+  },
+  "W6b19b4": {
+    "role": "D",
+    "versions": [
+      {
+        "changed": [
+          "config.json",
+          "entry.py"
+        ],
+        "configuration": "e6f15412ab6266a86cbc32a787165ca8e62aab8243091f0826c5c96a0cfb802a",
+        "entry": "70f493ae70fc88ce32da23b0545cf003d88d59069088af4feda4422f0a5e5467",
+        "error": "output cap",
+        "images": 8,
+        "input": 194553,
+        "output": 15522,
+        "round": 1,
+        "seconds": 976.0,
+        "tests": {
+          "G315": [
+            "rejected",
+            null,
+            null,
+            null,
+            null,
+            "step",
+            "RuntimeError"
+          ],
+          "G316": [
+            "rejected",
+            null,
+            null,
+            null,
+            null,
+            "step",
+            "RuntimeError"
+          ]
+        },
+        "tools": 62,
+        "updates": 4
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "grasp_index": 1,
+  "grasp_objective": "support",
+  "support_depth_fraction": 0.35,
+  "support_preload_m": 0.00195,
+  "entry_route": "observe",
+  "refinement_mode": "stereo_anchor",
+  "closure_mode": "current_surface_endpoint",
+  "transport_route": "box_visible",
+  "transport_arm_step": 0.018,
+  "box_acquisition": "edge",
+  "trial_condition": "settled"
+}

@@ -1,0 +1,11 @@
+{
+  "changed_outside": [
+    "name",
+    "label",
+    "tail"
+  ],
+  "original": "rejected",
+  "same": null,
+  "second": "rejected",
+  "visible_sha256": "a7d5ab1250920d154211ea7ec998f976973dc6581b4047f057729b5c5d0dbaf4"
+}

@@ -1,0 +1,21 @@
+{
+  "frames": [
+    [
+      "one",
+      36
+    ],
+    [
+      "step",
+      412
+    ],
+    [
+      "_plan",
+      308
+    ]
+  ],
+  "kind": "RuntimeError",
+  "message": "no safe geometric instruction",
+  "phase": "step",
+  "prefix": 297,
+  "status": "rejected"
+}

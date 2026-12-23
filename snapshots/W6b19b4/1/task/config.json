@@ -1,0 +1,8 @@
+{
+  "entry": "task/entry.py",
+  "controller": "Controller",
+  "camera_mode": "overhead_stereo_rgb",
+  "target": "golf_ball",
+  "handoff_after_stable_frames": 15,
+  "notes": "All geometry and object coordinates are estimated online from permitted observations."
+}

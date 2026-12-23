@@ -1,0 +1,16 @@
+{
+  "method": "OS SystemRandom two independent shuffles",
+  "names": [
+    "W57224a",
+    "W6b19b4"
+  ],
+  "order": [
+    "W6b19b4",
+    "W57224a"
+  ],
+  "roles": {
+    "W57224a": "C",
+    "W6b19b4": "D"
+  },
+  "time": "2026-12-23T15:28:42.454097+08:00"
+}

@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "layout_and_init": true,
+    "syntax_failures": []
+  },
+  "feedback": "offline_only",
+  "input_1": {
+    "kind": "RuntimeError",
+    "phase": "step",
+    "status": "rejected"
+  },
+  "input_2": {
+    "kind": "RuntimeError",
+    "phase": "step",
+    "status": "rejected"
+  },
+  "round": 1
+}

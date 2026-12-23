@@ -1,0 +1,142 @@
+[
+  {
+    "error": "output cap",
+    "events": 4,
+    "images": [],
+    "reported_total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 144629,
+      "inputTokens": 194553,
+      "outputTokens": 15522,
+      "reasoningOutputTokens": 8833,
+      "totalTokens": 210075
+    },
+    "round": "1",
+    "seconds": 976.0240107420832,
+    "tools": {
+      "python": 1,
+      "read": 11,
+      "write": 2
+    },
+    "workspace": "W6b19b4"
+  },
+  {
+    "error": "unexpected item contextCompaction",
+    "events": 32,
+    "images": [
+      "sample/cam_overhead.png",
+      "sample/cam_stereo_left.png",
+      "sample/cam_wrist_right.png",
+      "sample/cam_overhead.png",
+      "sample/cam_stereo_left.png",
+      "sample/cam_stereo_right.png",
+      "sample/cam_wrist_left.png",
+      "sample/cam_wrist_right.png"
+    ],
+    "reported_total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 1785245,
+      "inputTokens": 1881103,
+      "outputTokens": 29343,
+      "reasoningOutputTokens": 19392,
+      "totalTokens": 1910446
+    },
+    "round": "incident1",
+    "seconds": 691.1057635280304,
+    "tools": {
+      "image": 8,
+      "list": 4,
+      "python": 23,
+      "read": 13
+    },
+    "workspace": "W6b19b4"
+  },
+  {
+    "error": null,
+    "events": 17,
+    "images": [
+      "sample/cam_overhead.png",
+      "sample/cam_stereo_left.png",
+      "sample/cam_stereo_right.png",
+      "sample/cam_wrist_left.png",
+      "sample/cam_wrist_right.png"
+    ],
+    "reported_total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 838572,
+      "inputTokens": 919328,
+      "outputTokens": 5679,
+      "reasoningOutputTokens": 2181,
+      "totalTokens": 925007
+    },
+    "round": "1",
+    "seconds": 139.99839938106015,
+    "tools": {
+      "image": 5,
+      "list": 5,
+      "python": 7,
+      "read": 27,
+      "write": 1
+    },
+    "workspace": "W57224a"
+  },
+  {
+    "error": null,
+    "events": 23,
+    "images": [],
+    "reported_total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 657078,
+      "inputTokens": 698129,
+      "outputTokens": 9687,
+      "reasoningOutputTokens": 7341,
+      "totalTokens": 707816
+    },
+    "round": "2",
+    "seconds": 421.44196566194296,
+    "tools": {
+      "list": 3,
+      "python": 5,
+      "read": 26,
+      "write": 1
+    },
+    "workspace": "W57224a"
+  },
+  {
+    "error": null,
+    "events": 1,
+    "images": [],
+    "reported_total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 702924,
+      "inputTokens": 745267,
+      "outputTokens": 10491,
+      "reasoningOutputTokens": 7756,
+      "totalTokens": 755758
+    },
+    "round": "3",
+    "seconds": 437.4221663279459,
+    "tools": {},
+    "workspace": "W57224a"
+  },
+  {
+    "error": "unexpected item contextCompaction",
+    "events": 3,
+    "images": [],
+    "reported_total": {
+      "cacheWriteInputTokens": 0,
+      "cachedInputTokens": 1000276,
+      "inputTokens": 1082965,
+      "outputTokens": 6761,
+      "reasoningOutputTokens": 3106,
+      "totalTokens": 1089726
+    },
+    "round": "incident2",
+    "seconds": 206.41745968698524,
+    "tools": {
+      "python": 1,
+      "read": 1
+    },
+    "workspace": "W57224a"
+  }
+]

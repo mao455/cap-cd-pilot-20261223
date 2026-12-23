@@ -1,0 +1,78 @@
+{
+  "plans": [
+    {
+      "center_local_m": [
+        0.06906194139791562,
+        0.03656678414865644,
+        0.12953938750936655
+      ],
+      "radius_m": 0.021,
+      "open_hand": {
+        "right_finger1_joint1": 0.7009145092187244,
+        "right_finger2_joint1": 0.6370479201835737,
+        "right_finger3_joint1": 1.0759393281513085,
+        "right_finger4_joint1": 0.1,
+        "right_finger5_joint1": 0.1,
+        "right_finger1_joint2": -0.0649474660429293,
+        "right_finger2_joint2": 0.09311218202025452,
+        "right_finger3_joint2": -0.19327322268388117,
+        "right_finger4_joint2": 0.2101050764322281,
+        "right_finger5_joint2": 0.1872422844171524,
+        "right_finger1_joint3": -0.11259378941940923,
+        "right_finger2_joint3": 0.09524577276722375,
+        "right_finger3_joint3": 0.5818302749128916,
+        "right_finger4_joint3": 0.4,
+        "right_finger5_joint3": 0.4,
+        "right_finger1_joint4": 1.215252663743434,
+        "right_finger2_joint4": 0.16387334022075226,
+        "right_finger3_joint4": 0.2667655054635633,
+        "right_finger4_joint4": 0.4,
+        "right_finger5_joint4": 0.4
+      },
+      "closed_hand": {
+        "right_finger1_joint1": 0.7593629919493156,
+        "right_finger2_joint1": 0.5305654784352942,
+        "right_finger3_joint1": 1.039424735311492,
+        "right_finger4_joint1": 0.1,
+        "right_finger5_joint1": 0.1,
+        "right_finger1_joint2": 0.07040513673092359,
+        "right_finger2_joint2": 0.16243415941949765,
+        "right_finger3_joint2": 0.02450506127448802,
+        "right_finger4_joint2": 0.2101050764322281,
+        "right_finger5_joint2": 0.1872422844171524,
+        "right_finger1_joint3": 0.42865463825108796,
+        "right_finger2_joint3": 0.4241427073328436,
+        "right_finger3_joint3": 0.5649167782354496,
+        "right_finger4_joint3": 0.4,
+        "right_finger5_joint3": 0.4,
+        "right_finger1_joint4": 0.2860562365665877,
+        "right_finger2_joint4": 0.5639708789184757,
+        "right_finger3_joint4": 0.2098495365713496,
+        "right_finger4_joint4": 0.4,
+        "right_finger5_joint4": 0.4
+      },
+      "orientation": [
+        [
+          -0.18652075362958498,
+          -0.4042048124734651,
+          0.8954487579078677
+        ],
+        [
+          -0.4042048124734651,
+          0.862302003629585,
+          0.3050470850699851
+        ],
+        [
+          -0.8954487579078677,
+          -0.3050470850699851,
+          -0.3242187500000002
+        ]
+      ],
+      "fingers": [
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

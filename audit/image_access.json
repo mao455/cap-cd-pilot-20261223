@@ -1,0 +1,18 @@
+{
+  "W57224a": {
+    "correct": true,
+    "distinct_images": [
+      "sample/check.png"
+    ],
+    "opens": 4,
+    "program": true
+  },
+  "W6b19b4": {
+    "correct": true,
+    "distinct_images": [
+      "sample/check.png"
+    ],
+    "opens": 3,
+    "program": true
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "adapted_from_local": [
+    "README.md",
+    "REPORT.md",
+    "audit/W57224a_invariance.json",
+    "audit/findings.md",
+    "audit/isolation.md",
+    "audit/knowledge.md",
+    "audit/lexical.json",
+    "audit/summary.json",
+    "audit/usage.json",
+    "tools/freeze.py"
+  ],
+  "omitted_locked_files": [
+    "tools/direct.py",
+    "tools/probe.py",
+    "tools/recheck.py",
+    "tools/start_pair.py"
+  ],
+  "changed_locked_files": [
+    "tools/freeze.py"
+  ],
+  "local_only": [
+    "raw captures",
+    "trajectories",
+    "session records",
+    "runtime",
+    "robot models and meshes"
+  ]
+}

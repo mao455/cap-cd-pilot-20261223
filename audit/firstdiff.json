@@ -1,0 +1,112 @@
+{
+  "archive": 1.4431416988372803,
+  "earlier_max": 0.0,
+  "first_image_mismatch": 0,
+  "input_q": 1.460295557975769,
+  "journal": [
+    [
+      1,
+      "container_observation"
+    ],
+    [
+      1,
+      "decision"
+    ],
+    [
+      2,
+      "decision"
+    ],
+    [
+      3,
+      "transition"
+    ],
+    [
+      3,
+      "local_IK_admission"
+    ],
+    [
+      3,
+      "solver_diagnostics"
+    ],
+    [
+      3,
+      "decision"
+    ],
+    [
+      4,
+      "attempt27_supported_source"
+    ],
+    [
+      4,
+      "local_IK_admission"
+    ],
+    [
+      4,
+      "solver_diagnostics"
+    ],
+    [
+      4,
+      "decision"
+    ],
+    [
+      5,
+      "attempt27_supported_source"
+    ],
+    [
+      5,
+      "local_IK_admission"
+    ],
+    [
+      5,
+      "solver_diagnostics"
+    ],
+    [
+      5,
+      "decision"
+    ],
+    [
+      6,
+      "attempt27_supported_source"
+    ],
+    [
+      6,
+      "container_observation"
+    ],
+    [
+      6,
+      "approach_away_from_container"
+    ],
+    [
+      6,
+      "prospective_route_condition"
+    ],
+    [
+      6,
+      "route_selected"
+    ],
+    [
+      6,
+      "transition"
+    ],
+    [
+      6,
+      "local_IK_admission"
+    ],
+    [
+      6,
+      "solver_diagnostics"
+    ],
+    [
+      6,
+      "decision"
+    ]
+  ],
+  "name": "elbow_joint",
+  "previous": 1.4500001668930054,
+  "ref": 1.4431930780410767,
+  "stage": [
+    "approach",
+    "approach"
+  ],
+  "t": 6
+}
